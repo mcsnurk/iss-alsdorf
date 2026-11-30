@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:iss-alsdorf-1796057400-4bffb7f84dfd@iss-alsdorf
-DTSTAMP:20261129T204034Z
+DTSTAMP:20261130T084011Z
 DTSTART:20261130T165229Z
 DTEND:20261130T165801Z
 SUMMARY:🛰️ ISS sichtbar – ca. 6 Min.
@@ -29,9 +29,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iss-alsdorf-1796230200-df4d3d1f58c6@iss-alsdorf
-DTSTAMP:20261129T204034Z
+DTSTAMP:20261130T084011Z
 DTSTART:20261202T165412Z
-DTEND:20261202T165645Z
+DTEND:20261202T165646Z
 SUMMARY:🛰️ ISS sichtbar – ca. 3 Min.
 DESCRIPTION:Sichtbarer ISS-Überflug über Alsdorf\nSichtbar: 17:54–17:56 U
  hr\nHöchster Punkt: 17:55 Uhr bei 12° Richtung SW\nBeginn: WSW (246°)\nE
@@ -47,9 +47,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iss-alsdorf-1796970000-2c2ec232ecd9@iss-alsdorf
-DTSTAMP:20261129T204034Z
-DTSTART:20261211T062739Z
-DTEND:20261211T063206Z
+DTSTAMP:20261130T084011Z
+DTSTART:20261211T062743Z
+DTEND:20261211T063210Z
 SUMMARY:🛰️ ISS sichtbar – ca. 4 Min.
 DESCRIPTION:Sichtbarer ISS-Überflug über Alsdorf\nSichtbar: 07:27–07:32 U
  hr\nHöchster Punkt: 07:29 Uhr bei 17° Richtung SO\nBeginn: S (183°)\nEnd
@@ -65,9 +65,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iss-alsdorf-1797054000-c7bcb6e547a0@iss-alsdorf
-DTSTAMP:20261129T204034Z
-DTSTART:20261212T054051Z
-DTEND:20261212T054300Z
+DTSTAMP:20261130T084011Z
+DTSTART:20261212T054056Z
+DTEND:20261212T054304Z
 SUMMARY:🛰️ ISS sichtbar – ca. 2 Min.
 DESCRIPTION:Sichtbarer ISS-Überflug über Alsdorf\nSichtbar: 06:40–06:43 U
  hr\nHöchster Punkt: 06:41 Uhr bei 11° Richtung SO\nBeginn: SSO (155°)\nE
@@ -82,15 +82,33 @@ DESCRIPTION:ISS ist in 10 Minuten sichtbar
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:iss-alsdorf-1797142800-74901568d88c@iss-alsdorf
-DTSTAMP:20261129T204034Z
-DTSTART:20261213T062655Z
-DTEND:20261213T063300Z
+UID:iss-alsdorf-1797143400-8687961ea774@iss-alsdorf
+DTSTAMP:20261130T084011Z
+DTSTART:20261213T062700Z
+DTEND:20261213T063305Z
 SUMMARY:🛰️ ISS sichtbar – ca. 6 Min.
-DESCRIPTION:Sichtbarer ISS-Überflug über Alsdorf\nSichtbar: 07:26–07:33 U
- hr\nHöchster Punkt: 07:29 Uhr bei 33° Richtung SSO\nBeginn: SW (215°)\nE
- nde: O (85°)\n\nBerechnet für Alsdorf-Stadtmitte. Sichtbarkeit kann durc
+DESCRIPTION:Sichtbarer ISS-Überflug über Alsdorf\nSichtbar: 07:27–07:33 U
+ hr\nHöchster Punkt: 07:30 Uhr bei 33° Richtung SSO\nBeginn: SW (215°)\nE
+ nde: O (84°)\n\nBerechnet für Alsdorf-Stadtmitte. Sichtbarkeit kann durc
  h Wolken und lokale Hindernisse eingeschränkt sein.
+LOCATION:Alsdorf, Nordrhein-Westfalen
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:ISS ist in 10 Minuten sichtbar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iss-alsdorf-1797226800-bf0b122255e7@iss-alsdorf
+DTSTAMP:20261130T084011Z
+DTSTART:20261214T053916Z
+DTEND:20261214T054443Z
+SUMMARY:🛰️ ISS sichtbar – ca. 5 Min.
+DESCRIPTION:Sichtbarer ISS-Überflug über Alsdorf\nSichtbar: 06:39–06:44 U
+ hr\nHöchster Punkt: 06:41 Uhr bei 23° Richtung SSO\nBeginn: SSW (200°)\n
+ Ende: O (90°)\n\nBerechnet für Alsdorf-Stadtmitte. Sichtbarkeit kann dur
+ ch Wolken und lokale Hindernisse eingeschränkt sein.
 LOCATION:Alsdorf, Nordrhein-Westfalen
 TRANSP:TRANSPARENT
 BEGIN:VALARM
